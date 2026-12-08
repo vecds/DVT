@@ -29,6 +29,7 @@ For LDA, you can use the lda() function from the "MASS" package.
 
 library(MASS) 
 lda_result <- lda(Species~., data=iris) 
+print(lda_result)
 summary(lda_result)
 
 4.Correlation Analysis:
@@ -63,7 +64,6 @@ anova(anova_model)
 
 
 Remember to install and load necessary packages (install.packages() and library()) before using functions from external packages. 
-Additionally, always refer to the documentation for each function/package for more detailed usage instructions and options.
 
 
 
